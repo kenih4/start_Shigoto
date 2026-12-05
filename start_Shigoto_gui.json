@@ -8,7 +8,7 @@
     "open_web": true,
     "server_login": true,
     "screen": true,
-    "hotspot": true,
+    "hotspot": false,
     "oto": true,
     "mail": true,
     "copy_shift": true,

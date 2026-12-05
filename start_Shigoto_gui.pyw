@@ -37,7 +37,7 @@ ITEMS = [
          cmd=rf'{PS} "{GIT}\open_web\open_web.ps1"', cwd=rf"{GIT}\open_web"),
     dict(id="server_login", name="サーバー接続 (server_login.bat)", wait=False, keep_open=True,
          cmd=rf"{GIT}\Startup\server_login.bat"),
-    dict(id="screen", name="画面オフ時間を1分にする", wait=True,
+    dict(id="screen", name="画面オフ1分・スリープなしにする", wait=True,
          cmd=rf'{PS} "{BASE}\SetScreenTimeout.ps1"'),
     dict(id="hotspot", name="Wi-Fiホットスポット ON", wait=True,
          cmd=rf'{PS} "{GIT}\setup-ntfy\hotspot-wifi.ps1" -KeepSettingsOpen'),

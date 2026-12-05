@@ -17,5 +17,9 @@ powercfg /change monitor-timeout-ac 1
 # バッテリ駆動のとき
 powercfg /change monitor-timeout-dc 1
 
+# スリープは「なし」にする(スリープするとモバイルホットスポットが切れるため)
+powercfg /change standby-timeout-ac 0
+powercfg /change standby-timeout-dc 0
+
 Write-Host "Debug"
 #powercfg /query $PowerPlan
